@@ -1,0 +1,4 @@
+openai:
+  api-key: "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"
+  model: "gpt-4o-mini"
+  max-tokens: 512
