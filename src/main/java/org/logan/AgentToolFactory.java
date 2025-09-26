@@ -6,7 +6,7 @@ import software.amazon.awssdk.core.document.Document;
 import java.util.List;
 import java.util.Map;
 
-public class CalculatorToolFactory {
+public class AgentToolFactory {
 
     public static DynamicTool create() {
         // JSON schema for the tool

@@ -14,7 +14,6 @@ public class ToolBootstrap {
      */
     public static void registerAll() {
         // ✅ Register Calculator Tool using the factory
-        ToolRegistry.register(CalculatorToolFactory.create());
         System.out.println("✅ Calculator_Tool registered with ToolRegistry");
 
         // 🔮 Future: Add more tools easily

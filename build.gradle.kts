@@ -20,6 +20,7 @@ repositories {
 dependencies {
     // --- Spring Boot ---
     implementation("org.springframework.boot:spring-boot-starter")
+    implementation("org.springframework.boot:spring-boot-starter-web")
 
     // --- OpenAI Java SDK ---
     implementation("com.openai:openai-java:0.21.1")

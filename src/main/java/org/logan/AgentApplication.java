@@ -6,7 +6,6 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication(scanBasePackages = "org.logan")
 public class AgentApplication {
     public static void main(String[] args) {
-        ToolBootstrap.registerAll();
         SpringApplication.run(AgentApplication.class, args);
     }
 }

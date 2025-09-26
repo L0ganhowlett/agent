@@ -7,7 +7,8 @@ import software.amazon.awssdk.services.bedrockruntime.model.*;
 
 import java.util.*;
 
-@Component
+
+
 public class BedrockScenario implements CommandLineRunner {
     public static final String DASHES = "-".repeat(80);
 
