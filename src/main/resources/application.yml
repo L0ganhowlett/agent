@@ -1,1 +1,11 @@
-#Add config here
+openai:
+  api-key: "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"
+  model: "gpt-4o-mini"
+  max-tokens: 512
+aws:
+  bedrock:
+    region: ap-south-1
+    credentials:
+      accessKeyId: AKIAZ3MGNAVHHCEOJEXT
+      secretAccessKey: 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
+    api-key: ABSKQmVkcm9ja0FQSUtleS03MDI3LWF0LTY3NzI3NjA5MTcyNjpVdVJISDd0b01NRkRVOXo0d2RwcVBtbHdVNEZNYVBnWlA2aTlIWnByS3B3K2ZodTlGNktibW1yTUFoST0=
